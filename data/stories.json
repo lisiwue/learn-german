@@ -1,0 +1,71 @@
+[
+    {
+        "title": "Der Fuchs in der Stadt",
+        "german_text": "In einer großen, lauten Stadt lebte ein kleiner Fuchs namens Finn. Finn war neugierig und liebte Abenteuer. Eines Nachts, als der Mond hell schien, schlich Finn aus seinem Versteck unter einem alten Schuppen. Die Straßen waren leer und die Lichter der Stadt funkelten wie Sterne. Er sah hohe Gebäude, die in den Himmel ragten, und bunte Autos, die leise vorbeifuhren. Plötzlich roch er etwas Leckeres. Der Geruch kam von einer Bäckerei. Durch das Fenster sah er einen Bäcker, der frische Brötchen machte. Finn konnte nicht widerstehen. Leise schlüpfte er durch eine offene Tür. Im Inneren war es warm und der Duft von Brot war überall. Der Bäcker bemerkte den kleinen Fuchs und lächelte. Er gab Finn ein kleines Stück Brot. Finn war so glücklich, dass er mit dem Schwanz wedelte, bevor er mit seiner Belohnung in die Nacht verschwand.",
+        "translations": {
+            "fuchs": { "en": "fox", "pronunciation": "fooks" },
+            "stadt": { "en": "city", "pronunciation": "shtat" },
+            "lebte": { "en": "lived", "pronunciation": "layb-tuh" },
+            "kleiner": { "en": "small", "pronunciation": "kly-ner" },
+            "neugierig": { "en": "curious", "pronunciation": "noy-gear-ish" },
+            "abenteuer": { "en": "adventure", "pronunciation": "ah-ben-toy-er" },
+            "nachts": { "en": "at night", "pronunciation": "nakhts" },
+            "mond": { "en": "moon", "pronunciation": "mohnt" },
+            "schien": { "en": "shone", "pronunciation": "sheen" },
+            "schlich": { "en": "snuck", "pronunciation": "shlish" },
+            "versteck": { "en": "hiding place", "pronunciation": "fer-shtek" },
+            "schuppen": { "en": "shed", "pronunciation": "shoo-pen" },
+            "straßen": { "en": "streets", "pronunciation": "shtrah-sen" },
+            "leer": { "en": "empty", "pronunciation": "lair" },
+            "lichter": { "en": "lights", "pronunciation": "lish-ter" },
+            "funkelten": { "en": "sparkled", "pronunciation": "foon-kelt-en" },
+            "sterne": { "en": "stars", "pronunciation": "shter-nuh" },
+            "gebäude": { "en": "buildings", "pronunciation": "ge-boy-duh" },
+            "himmel": { "en": "sky", "pronunciation": "him-mel" },
+            "ragten": { "en": "towered", "pronunciation": "rahg-ten" },
+            "autos": { "en": "cars", "pronunciation": "ow-toes" },
+            "leise": { "en": "quietly", "pronunciation": "ly-zuh" },
+            "roch": { "en": "smelled", "pronunciation": "rokh" },
+            "leckeres": { "en": "something delicious", "pronunciation": "lek-er-es" },
+            "bäckerei": { "en": "bakery", "pronunciation": "bek-er-eye" },
+            "fenster": { "en": "window", "pronunciation": "fen-ster" },
+            "bäcker": { "en": "baker", "pronunciation": "bek-er" },
+            "frische": { "en": "fresh", "pronunciation": "fri-shuh" },
+            "brötchen": { "en": "bread rolls", "pronunciation": "brurt-chen" },
+            "widerstehen": { "en": "resist", "pronunciation": "vee-der-shtay-en" },
+            "schlüpfte": { "en": "slipped", "pronunciation": "shloopf-tuh" },
+            "offene": { "en": "open", "pronunciation": "of-en-uh" },
+            "tür": { "en": "door", "pronunciation": "ture" },
+            "inneren": { "en": "inside", "pronunciation": "in-er-en" },
+            "warm": { "en": "warm", "pronunciation": "varm" },
+            "duft": { "en": "smell", "pronunciation": "dooft" },
+            "brot": { "en": "bread", "pronunciation": "broht" },
+            "bemerkte": { "en": "noticed", "pronunciation": "buh-merk-tuh" },
+            "lächelte": { "en": "smiled", "pronunciation": "lesh-el-tuh" },
+            "gab": { "en": "gave", "pronunciation": "gahp" },
+            "stück": { "en": "piece", "pronunciation": "shtook" },
+            "glücklich": { "en": "happy", "pronunciation": "glook-lish" },
+            "schwanz": { "en": "tail", "pronunciation": "shvants" },
+            "wedelte": { "en": "wagged", "pronunciation": "vay-del-tuh" },
+            "belohnung": { "en": "reward", "pronunciation": "be-loh-noong" },
+            "verschwand": { "en": "disappeared", "pronunciation": "fer-shvant" }
+        },
+        "questions": [
+            {
+                "question": "Was ist Finn von Beruf?",
+                "options": ["Ein Bäcker", "Ein Abenteurer", "Ein Fuchs"],
+                "answer": "Ein Fuchs"
+            },
+            {
+                "question": "Was hat Finn in der Bäckerei bekommen?",
+                "options": ["Einen Kuchen", "Ein Stück Brot", "Nichts"],
+                "answer": "Ein Stück Brot"
+            },
+            {
+                "question": "Warum ging Finn in die Bäckerei?",
+                "options": ["Weil er müde war", "Weil er etwas Leckeres roch", "Weil er den Bäcker besuchen wollte"],
+                "answer": "Weil er etwas Leckeres roch"
+            }
+        ]
+    }
+]

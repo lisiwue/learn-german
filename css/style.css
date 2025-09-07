@@ -1,0 +1,233 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+:root {
+    --primary-color: #007bff;
+    --light-color: #f4f4f4;
+    --dark-color: #333;
+    --background-color: #eef2f7;
+    --card-background: #ffffff;
+    --shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background: var(--background-color);
+    color: var(--dark-color);
+}
+
+header {
+    background: var(--card-background);
+    padding: 1rem 0;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+header h1 {
+    margin: 0;
+    color: var(--primary-color);
+}
+
+nav ul {
+    padding: 0;
+    list-style: none;
+    margin-top: 10px;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav a {
+    color: var(--dark-color);
+    text-decoration: none;
+    font-weight: 600;
+    padding-bottom: 5px;
+    transition: color 0.3s, border-bottom 0.3s;
+}
+
+nav a.active, nav a:hover {
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--primary-color);
+}
+
+main {
+    padding: 20px;
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+.content-section {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.card {
+    background: var(--card-background);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    margin-top: 0;
+    color: var(--primary-color);
+}
+
+.foldable-title {
+    cursor: pointer;
+    user-select: none;
+    position: relative;
+    padding-right: 20px;
+}
+
+.foldable-title::after {
+    content: '▶';
+    position: absolute;
+    right: 0;
+    transition: transform 0.2s;
+}
+
+.foldable-title.expanded::after {
+    transform: rotate(90deg);
+}
+
+.foldable-content {
+    padding-top: 10px;
+}
+
+.word {
+    cursor: pointer;
+    border-bottom: 2px dotted var(--primary-color);
+    position: relative;
+}
+
+.tooltip {
+    display: none;
+    position: absolute;
+    background-color: var(--dark-color);
+    color: var(--light-color);
+    border: 1px solid #ccc;
+    padding: 10px;
+    z-index: 100;
+    border-radius: 5px;
+    font-size: 0.9em;
+    min-width: 150px;
+}
+
+.question-block, .exercise-block {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+}
+
+.question-block ul {
+    list-style: none;
+    padding: 0;
+}
+
+.check-btn {
+    margin-top: 10px;
+    padding: 8px 15px;
+    background: var(--primary-color);
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.check-btn:hover {
+    background: #0056b3;
+}
+
+.feedback {
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+.correct {
+    color: green;
+}
+
+.incorrect {
+    color: red;
+}
+
+/* Flashcard Styles */
+.flashcard-container {
+    perspective: 1000px;
+    height: 200px;
+}
+
+.flashcard {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.6s;
+    cursor: pointer;
+}
+
+.flashcard.is-flipped {
+    transform: rotateY(180deg);
+}
+
+.flashcard-face {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+}
+
+.flashcard-front {
+    background: var(--card-background);
+}
+
+.flashcard-back {
+    background: var(--card-background);
+    transform: rotateY(180deg);
+    flex-direction: column;
+}
+
+.flashcard-back .translation {
+    font-weight: bold;
+}
+
+.flashcard-back .pronunciation {
+    font-style: italic;
+    color: #555;
+}
+
+.flashcard-hint {
+    margin-top: 15px;
+    font-size: 0.9rem;
+    color: #777;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: var(--dark-color);
+    color: var(--light-color);
+    margin-top: 40px;
+}

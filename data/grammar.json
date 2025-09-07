@@ -1,0 +1,39 @@
+[
+    {
+        "title": "Verb Conjugation: Sein (to be)",
+        "exercises": [
+            {
+                "question": "Ich ___ müde.",
+                "answer": "bin"
+            },
+            {
+                "question": "Du ___ mein Freund.",
+                "answer": "bist"
+            },
+            {
+                "question": "Er/Sie/Es ___ schnell.",
+                "answer": "ist"
+            }
+        ]
+    },
+    {
+        "title": "Articles: Der, Die, Das",
+        "exercises": [
+            {
+                "question": "___ Apfel ist rot.",
+                "options": ["Der", "Die", "Das"],
+                "answer": "Der"
+            },
+            {
+                "question": "___ Blume ist schön.",
+                "options": ["Der", "Die", "Das"],
+                "answer": "Die"
+            },
+            {
+                "question": "___ Auto ist neu.",
+                "options": ["Der", "Die", "Das"],
+                "answer": "Das"
+            }
+        ]
+    }
+]

@@ -1,0 +1,20 @@
+[
+    {
+        "word": "Haus",
+        "translation": "House",
+        "pronunciation": "hows",
+        "hint": "Das ist mein ___."
+    },
+    {
+        "word": "Apfel",
+        "translation": "Apple",
+        "pronunciation": "ap-fel",
+        "hint": "Ich esse einen ___."
+    },
+    {
+        "word": "laufen",
+        "translation": "to run",
+        "pronunciation": "low-fen",
+        "hint": "Wir ___ im Park."
+    }
+]
