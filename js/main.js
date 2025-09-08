@@ -1,3 +1,21 @@
+function shuffle(array) {
+    let currentIndex = array.length, randomIndex;
+
+    // While there remain elements to shuffle.
+    while (currentIndex !== 0) {
+
+        // Pick a remaining element.
+        randomIndex = Math.floor(Math.random() * currentIndex);
+        currentIndex--;
+
+        // And swap it with the current element.
+        [array[currentIndex], array[randomIndex]] = [
+            array[randomIndex], array[currentIndex]];
+    }
+
+    return array;
+}
+
 document.addEventListener('DOMContentLoaded', () => {
     setupNavigation();
     loadStories();
@@ -58,16 +76,32 @@ function createStoryCard(story, storyIndex) {
         return word;
     }).join(' ');
 
-    let questionsHtml = story.questions.map((q, qIndex) => `
-        <div class="question-block">
-            <p>${qIndex + 1}. ${q.question}</p>
-            <ul>
-                ${q.options.map(option => `<li><label><input type="radio" name="story${storyIndex}_q${qIndex}" value="${option}"> ${option}</label></li>`).join('')}
-            </ul>
-            <button class="check-btn" onclick="checkAnswer(this, '${q.answer}')">Check</button>
-            <div class="feedback"></div>
-        </div>
-    `).join('');
+    let questionsHtml = story.questions.map((q, qIndex) => {
+        if (q.options) {
+            // Multiple choice question
+            const shuffledOptions = shuffle([...q.options]);
+            return `
+                <div class="question-block">
+                    <p>${qIndex + 1}. ${q.question}</p>
+                    <ul>
+                        ${shuffledOptions.map(option => `<li><label><input type="radio" name="story${storyIndex}_q${qIndex}" value="${option}"> ${option}</label></li>`).join('')}
+                    </ul>
+                    <button class="check-btn" onclick="checkAnswer(this, '${q.answer}')">Check</button>
+                    <div class="feedback"></div>
+                </div>
+            `;
+        } else {
+            // Open-ended question
+            return `
+                <div class="question-block">
+                    <p>${qIndex + 1}. ${q.question}</p>
+                    <input type="text" id="story${storyIndex}_q${qIndex}" class="open-ended-input">
+                    <button class="check-btn" onclick="checkAnswer(this, '${q.answer}', 'story${storyIndex}_q${qIndex}')">Check</button>
+                    <div class="feedback"></div>
+                </div>
+            `;
+        }
+    }).join('');
 
     card.innerHTML = `
         <h3 class="foldable-title">${story.title}</h3>
@@ -112,7 +146,8 @@ function createGrammarCard(exercise, exerciseIndex) {
     let exercisesHtml = exercise.exercises.map((ex, exIndex) => {
         let inputHtml;
         if (ex.options) {
-            inputHtml = `<ul>${ex.options.map(option => `<li><label><input type="radio" name="ex${exerciseIndex}_${exIndex}" value="${option}"> ${option}</label></li>`).join('')}</ul>`;
+            const shuffledOptions = shuffle([...ex.options]);
+            inputHtml = `<ul>${shuffledOptions.map(option => `<li><label><input type="radio" name="ex${exerciseIndex}_${exIndex}" value="${option}"> ${option}</label></li>`).join('')}</ul>`;
         } else {
             inputHtml = `<input type="text" id="ex${exerciseIndex}_${exIndex}">`;
         }
@@ -188,13 +223,25 @@ function createFlashcard(flashcardData) {
     return container;
 }
 
-function checkAnswer(button, correctAnswer) {
+function checkAnswer(button, correctAnswer, inputId) {
     const questionBlock = button.closest('.question-block');
-    const selectedOption = questionBlock.querySelector('input[type="radio"]:checked');
     const feedback = questionBlock.querySelector('.feedback');
+    let userAnswer;
 
-    if (selectedOption) {
-        if (selectedOption.value === correctAnswer) {
+    if (inputId) { // Open-ended question
+        const textInput = questionBlock.querySelector(`#${inputId}`);
+        if (textInput) {
+            userAnswer = textInput.value.trim();
+        }
+    } else { // Multiple choice
+        const selectedOption = questionBlock.querySelector('input[type="radio"]:checked');
+        if (selectedOption) {
+            userAnswer = selectedOption.value;
+        }
+    }
+
+    if (userAnswer) {
+        if (userAnswer.toLowerCase() === correctAnswer.toLowerCase()) {
             feedback.textContent = 'Correct!';
             feedback.className = 'feedback correct';
         } else {

@@ -16,5 +16,24 @@
         "translation": "to run",
         "pronunciation": "low-fen",
         "hint": "Wir ___ im Park."
+    },
+    {
+        "word": "Bahnhof",
+        "translation": "train station",
+        "pronunciation": "bahn-hof",
+        "hint": "Ich treffe dich am ___."
+    },
+    {
+        "word": "verspäten",
+        "translation": "to be late / to delay",
+        "pronunciation": "fer-shpay-ten",
+        "hint": "Der Zug wird sich ___."
+    },
+    {
+        "word": "Freundschaft",
+        "translation": "friendship",
+        "pronunciation": "froynt-shahft",
+        "hint": "Unsere ___ ist wichtig."
     }
 ]
+
