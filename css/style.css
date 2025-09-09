@@ -60,13 +60,17 @@ nav a.active, nav a:hover {
 
 main {
     padding: 20px;
-    max-width: 800px;
+    max-width: 1200px;
     margin: 20px auto;
 }
 
 .content-section {
-    display: flex;
-    flex-direction: column;
+    display: none;
+}
+
+.content-section.active {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
     gap: 20px;
 }
 
@@ -76,6 +80,10 @@ main {
     border-radius: 10px;
     box-shadow: var(--shadow);
     transition: transform 0.2s;
+}
+
+.card.expanded-story {
+    grid-column: 1 / -1;
 }
 
 .card:hover {

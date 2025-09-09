@@ -19,7 +19,6 @@ function shuffle(array) {
 document.addEventListener('DOMContentLoaded', () => {
     setupNavigation();
     loadStories();
-    loadGrammarExercises();
     loadFlashcards();
 });
 
@@ -37,9 +36,9 @@ function setupNavigation() {
 
             sections.forEach(section => {
                 if (section.id === sectionId) {
-                    section.style.display = 'flex';
+                    section.classList.add('active');
                 } else {
-                    section.style.display = 'none';
+                    section.classList.remove('active');
                 }
             });
         });
@@ -118,67 +117,25 @@ function createStoryCard(story, storyIndex) {
         const isHidden = content.style.display === 'none';
         content.style.display = isHidden ? 'block' : 'none';
         title.classList.toggle('expanded', isHidden);
-    });
+        card.classList.toggle('expanded-story', isHidden);
 
-    return card;
-}
-
-async function loadGrammarExercises() {
-    try {
-        const response = await fetch('data/grammar.json');
-        if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
-        const exercises = await response.json();
-        const grammarSection = document.getElementById('grammar');
-        grammarSection.innerHTML = '';
-        exercises.forEach((exercise, index) => {
-            grammarSection.appendChild(createGrammarCard(exercise, index));
-        });
-    } catch (error) {
-        console.error('Error loading grammar exercises:', error);
-        document.getElementById('grammar').innerHTML = '<p>Error loading grammar exercises.</p>';
-    }
-}
-
-function createGrammarCard(exercise, exerciseIndex) {
-    const card = document.createElement('div');
-    card.className = 'card';
-
-    let exercisesHtml = exercise.exercises.map((ex, exIndex) => {
-        let inputHtml;
-        if (ex.options) {
-            const shuffledOptions = shuffle([...ex.options]);
-            inputHtml = `<ul>${shuffledOptions.map(option => `<li><label><input type="radio" name="ex${exerciseIndex}_${exIndex}" value="${option}"> ${option}</label></li>`).join('')}</ul>`;
-        } else {
-            inputHtml = `<input type="text" id="ex${exerciseIndex}_${exIndex}">`;
+        if (isHidden) {
+            // Close other stories
+            const allStoryCards = document.querySelectorAll('#stories .card');
+            allStoryCards.forEach(otherCard => {
+                if (otherCard !== card) {
+                    otherCard.querySelector('.foldable-content').style.display = 'none';
+                    otherCard.querySelector('.foldable-title').classList.remove('expanded');
+                    otherCard.classList.remove('expanded-story');
+                }
+            });
         }
-
-        return `
-            <div class="exercise-block">
-                <p>${exIndex + 1}. ${ex.question.replace('___', inputHtml)}</p>
-                <button class="check-btn" onclick="checkGrammarAnswer(this, '${ex.answer}', 'ex${exerciseIndex}_${exIndex}')">Check</button>
-                <div class="feedback"></div>
-            </div>
-        `;
-    }).join('');
-
-    card.innerHTML = `
-        <h3 class="foldable-title">${exercise.title}</h3>
-        <div class="foldable-content" style="display: none;">
-            ${exercisesHtml}
-        </div>
-    `;
-
-    const title = card.querySelector('.foldable-title');
-    const content = card.querySelector('.foldable-content');
-
-    title.addEventListener('click', () => {
-        const isHidden = content.style.display === 'none';
-        content.style.display = isHidden ? 'block' : 'none';
-        title.classList.toggle('expanded', isHidden);
     });
 
     return card;
 }
+
+
 
 async function loadFlashcards() {
     try {
@@ -254,37 +211,25 @@ function checkAnswer(button, correctAnswer, inputId) {
     }
 }
 
-function checkGrammarAnswer(button, correctAnswer, inputName) {
-    const exerciseBlock = button.closest('.exercise-block');
-    const feedback = exerciseBlock.querySelector('.feedback');
-    let userAnswer;
 
-    const radio = exerciseBlock.querySelector(`input[type="radio"][name="${inputName}"]:checked`);
-    const textInput = exerciseBlock.querySelector(`#${inputName}`);
-
-    if (radio) {
-        userAnswer = radio.value;
-    } else if (textInput) {
-        userAnswer = textInput.value.trim();
-    }
-
-    if (userAnswer) {
-        if (userAnswer.toLowerCase() === correctAnswer.toLowerCase()) {
-            feedback.textContent = 'Correct!';
-            feedback.className = 'feedback correct';
-        } else {
-            feedback.textContent = `Incorrect. The correct answer is ${correctAnswer}.`;
-            feedback.className = 'feedback incorrect';
-        }
-    } else {
-        feedback.textContent = 'Please provide an answer.';
-        feedback.className = 'feedback incorrect';
-    }
-}
 
 function speak(text) {
+    // Log available voices to the console for debugging
+    console.log(speechSynthesis.getVoices());
+
     const utterance = new SpeechSynthesisUtterance(text);
     utterance.lang = 'de-DE';
+
+    // Try to find a German voice
+    const voices = speechSynthesis.getVoices();
+    const germanVoice = voices.find(voice => voice.lang === 'de-DE');
+
+    if (germanVoice) {
+        utterance.voice = germanVoice;
+    } else {
+        console.warn('No German voice found. Using default voice.');
+    }
+
     speechSynthesis.speak(utterance);
 }
 

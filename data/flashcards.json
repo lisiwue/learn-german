@@ -35,5 +35,66 @@
         "pronunciation": "froynt-shahft",
         "hint": "Unsere ___ ist wichtig."
     }
+    ,
+    {
+        "word": "Rechnung",
+        "translation": "bill, invoice",
+        "pronunciation": "rekh-noong",
+        "hint": "Könnte ich bitte die ___ bekommen?"
+    },
+    {
+        "word": "Aufzug",
+        "translation": "elevator, lift",
+        "pronunciation": "owf-tsook",
+        "hint": "Der ___ ist im Erdgeschoss."
+    },
+    {
+        "word": "Kleidung",
+        "translation": "clothing",
+        "pronunciation": "klai-doong",
+        "hint": "Ich kaufe neue ___."
+    },
+    {
+        "word": "Mitarbeiter",
+        "translation": "employee",
+        "pronunciation": "mit-ar-bai-ter",
+        "hint": "Der ___ hilft den Kunden."
+    },
+    {
+        "word": "Gutschein",
+        "translation": "voucher, coupon",
+        "pronunciation": "goot-shine",
+        "hint": "Ich habe einen ___."
+    },
+    {
+        "word": "Stockwerk",
+        "translation": "floor (of a building)",
+        "pronunciation": "shtok-verk",
+        "hint": "Das Geschäft ist im zweiten ___."
+    },
+    {
+        "word": "Kasse",
+        "translation": "checkout, cash register",
+        "pronunciation": "kas-seh",
+        "hint": "Bitte zahlen Sie an der ___."
+    },
+    {
+        "word": "bezahlen",
+        "translation": "to pay",
+        "pronunciation": "beh-tsah-len",
+        "hint": "Ich möchte mit Karte ___."
+    },
+    {
+        "word": "Berufserfahrung",
+        "translation": "work experience",
+        "pronunciation": "beh-roofs-er-fah-roong",
+        "hint": "Sie hat viel ___."
+    },
+    {
+        "word": "Kunde",
+        "translation": "customer",
+        "pronunciation": "koon-deh",
+        "hint": "Der ___ ist immer freundlich."
+    }
 ]
 
