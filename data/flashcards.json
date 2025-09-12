@@ -1,100 +1,243 @@
 [
     {
-        "word": "Haus",
-        "translation": "House",
-        "pronunciation": "hows",
-        "hint": "Das ist mein ___."
+        "word": "Antragstellung",
+        "translation": "application process",
+        "pronunciation": "an-trag-shtel-lung",
+        "hint": "Die ___ für Sozialleistungen kann kompliziert sein."
     },
     {
-        "word": "Apfel",
-        "translation": "Apple",
-        "pronunciation": "ap-fel",
-        "hint": "Ich esse einen ___."
+        "word": "Genehmigung",
+        "translation": "approval, permit",
+        "pronunciation": "ge-neh-mi-gung",
+        "hint": "Wir warten auf die ___ des Amtes."
     },
     {
-        "word": "laufen",
-        "translation": "to run",
-        "pronunciation": "low-fen",
-        "hint": "Wir ___ im Park."
+        "word": "Beratungsgespräch",
+        "translation": "counseling session",
+        "pronunciation": "be-ra-tungs-ge-shprech",
+        "hint": "Das ___ hat mir sehr geholfen."
     },
     {
-        "word": "Bahnhof",
-        "translation": "train station",
-        "pronunciation": "bahn-hof",
-        "hint": "Ich treffe dich am ___."
+        "word": "Unterstützungsangebot",
+        "translation": "support offer",
+        "pronunciation": "un-ter-shtü-tzungs-an-ge-bot",
+        "hint": "Es gibt ein breites ___ für Familien."
     },
     {
-        "word": "verspäten",
-        "translation": "to be late / to delay",
-        "pronunciation": "fer-shpay-ten",
-        "hint": "Der Zug wird sich ___."
+        "word": "Zuständigkeit",
+        "translation": "responsibility, jurisdiction",
+        "pronunciation": "tsoo-shten-dig-kite",
+        "hint": "Das liegt nicht in meiner ___."
     },
     {
-        "word": "Freundschaft",
-        "translation": "friendship",
-        "pronunciation": "froynt-shahft",
-        "hint": "Unsere ___ ist wichtig."
-    }
-    ,
-    {
-        "word": "Rechnung",
-        "translation": "bill, invoice",
-        "pronunciation": "rekh-noong",
-        "hint": "Könnte ich bitte die ___ bekommen?"
+        "word": "Maßnahme",
+        "translation": "measure, action",
+        "pronunciation": "mahs-nah-me",
+        "hint": "Wir müssen eine pädagogische ___ ergreifen."
     },
     {
-        "word": "Aufzug",
-        "translation": "elevator, lift",
-        "pronunciation": "owf-tsook",
-        "hint": "Der ___ ist im Erdgeschoss."
+        "word": "Kindeswohlgefährdung",
+        "translation": "child endangerment",
+        "pronunciation": "kin-des-vohl-ge-fehr-dung",
+        "hint": "Bei Verdacht auf ___ müssen wir sofort handeln."
     },
     {
-        "word": "Kleidung",
-        "translation": "clothing",
-        "pronunciation": "klai-doong",
-        "hint": "Ich kaufe neue ___."
+        "word": "Vormundschaft",
+        "translation": "guardianship",
+        "pronunciation": "for-mund-shaft",
+        "hint": "Das Gericht hat ihm die ___ übertragen."
     },
     {
-        "word": "Mitarbeiter",
-        "translation": "employee",
-        "pronunciation": "mit-ar-bai-ter",
-        "hint": "Der ___ hilft den Kunden."
+        "word": "Schweigepflicht",
+        "translation": "confidentiality",
+        "pronunciation": "shvy-ge-pflicht",
+        "hint": "Als Sozialarbeiter unterliege ich der ___."
     },
     {
-        "word": "Gutschein",
-        "translation": "voucher, coupon",
-        "pronunciation": "goot-shine",
-        "hint": "Ich habe einen ___."
+        "word": "Datenschutz",
+        "translation": "data protection",
+        "pronunciation": "da-ten-shuts",
+        "hint": "Der ___ ist bei Klientendaten sehr wichtig."
     },
     {
-        "word": "Stockwerk",
-        "translation": "floor (of a building)",
-        "pronunciation": "shtok-verk",
-        "hint": "Das Geschäft ist im zweiten ___."
+        "word": "Netzwerkarbeit",
+        "translation": "networking",
+        "pronunciation": "nets-verk-ar-bite",
+        "hint": "Gute ___ ist für die soziale Arbeit essenziell."
     },
     {
-        "word": "Kasse",
-        "translation": "checkout, cash register",
-        "pronunciation": "kas-seh",
-        "hint": "Bitte zahlen Sie an der ___."
+        "word": "Fallmanagement",
+        "translation": "case management",
+        "pronunciation": "fal-ma-nage-ment",
+        "hint": "Das ___ hilft, den Überblick über komplexe Fälle zu behalten."
     },
     {
-        "word": "bezahlen",
-        "translation": "to pay",
-        "pronunciation": "beh-tsah-len",
-        "hint": "Ich möchte mit Karte ___."
+        "word": "Ressourcenorientierung",
+        "translation": "resource orientation",
+        "pronunciation": "res-sour-cen-o-ri-en-tie-rung",
+        "hint": "Die ___ konzentriert sich auf die Stärken der Klienten."
     },
     {
-        "word": "Berufserfahrung",
-        "translation": "work experience",
-        "pronunciation": "beh-roofs-er-fah-roong",
-        "hint": "Sie hat viel ___."
+        "word": "Prävention",
+        "translation": "prevention",
+        "pronunciation": "pre-ven-tsyon",
+        "hint": "___ ist besser als Intervention."
     },
     {
-        "word": "Kunde",
-        "translation": "customer",
-        "pronunciation": "koon-deh",
-        "hint": "Der ___ ist immer freundlich."
+        "word": "Intervention",
+        "translation": "intervention",
+        "pronunciation": "in-ter-ven-tsyon",
+        "hint": "Manchmal ist eine schnelle ___ notwendig."
+    },
+    {
+        "word": "Protokoll",
+        "translation": "protocol, minutes",
+        "pronunciation": "pro-to-kol",
+        "hint": "Bitte schreiben Sie ein ___ der Sitzung."
+    },
+    {
+        "word": "Berichtswesen",
+        "translation": "reporting system",
+        "pronunciation": "be-richts-ve-sen",
+        "hint": "Das ___ stellt die Dokumentation sicher."
+    },
+    {
+        "word": "Hilfeplan",
+        "translation": "assistance plan",
+        "pronunciation": "hil-fe-plan",
+        "hint": "Gemeinsam erstellen wir einen ___."
+    },
+    {
+        "word": "Sozialleistung",
+        "translation": "social benefit",
+        "pronunciation": "zo-tsyal-ly-stung",
+        "hint": "Sie hat Anspruch auf eine ___."
+    },
+    {
+        "word": "Integration",
+        "translation": "integration",
+        "pronunciation": "in-te-gra-tsyon",
+        "hint": "Die ___ in die Gesellschaft ist ein wichtiges Ziel."
+    },
+    {
+        "word": "Sortiment",
+        "translation": "assortment, range",
+        "pronunciation": "zor-ti-ment",
+        "hint": "Das ___ in diesem Laden ist beeindruckend."
+    },
+    {
+        "word": "Umsatz",
+        "translation": "turnover, sales",
+        "pronunciation": "um-zats",
+        "hint": "Der ___ ist in diesem Quartal gestiegen."
+    },
+    {
+        "word": "Rabatt",
+        "translation": "discount",
+        "pronunciation": "ra-bat",
+        "hint": "Gibt es einen ___ auf dieses Produkt?"
+    },
+    {
+        "word": "Kassenbon",
+        "translation": "receipt",
+        "pronunciation": "kas-sen-bon",
+        "hint": "Bitte bewahren Sie den ___ gut auf."
+    },
+    {
+        "word": "Umtausch",
+        "translation": "exchange",
+        "pronunciation": "um-taush",
+        "hint": "Ein ___ ist nur mit Kassenbon möglich."
+    },
+    {
+        "word": "Reklamation",
+        "translation": "complaint",
+        "pronunciation": "re-kla-ma-tsyon",
+        "hint": "Ich habe eine ___ bezüglich dieses Artikels."
+    },
+    {
+        "word": "Lager",
+        "translation": "warehouse, stockroom",
+        "pronunciation": "la-ger",
+        "hint": "Ich muss im ___ nachsehen, ob wir das noch haben."
+    },
+    {
+        "word": "Inventur",
+        "translation": "inventory, stocktaking",
+        "pronunciation": "in-ven-toor",
+        "hint": "Einmal im Jahr machen wir ___."
+    },
+    {
+        "word": "Schaufenster",
+        "translation": "shop window",
+        "pronunciation": "shau-fens-ter",
+        "hint": "Das ___ wurde neu dekoriert."
+    },
+    {
+        "word": "Kaufvertrag",
+        "translation": "sales contract",
+        "pronunciation": "kauf-fer-trag",
+        "hint": "Bitte unterschreiben Sie den ___."
+    },
+    {
+        "word": "Lieferung",
+        "translation": "delivery",
+        "pronunciation": "lee-fe-rung",
+        "hint": "Die ___ erwarten wir am Montag."
+    },
+    {
+        "word": "Angebot",
+        "translation": "offer, special deal",
+        "pronunciation": "an-ge-bot",
+        "hint": "Diese Woche haben wir ein besonderes ___."
+    },
+    {
+        "word": "Nachfrage",
+        "translation": "demand",
+        "pronunciation": "nach-fra-ge",
+        "hint": "Die ___ nach diesem Produkt ist sehr hoch."
+    },
+    {
+        "word": "Preisvergleich",
+        "translation": "price comparison",
+        "pronunciation": "price-fer-gly-kh",
+        "hint": "Ein ___ lohnt sich oft."
+    },
+    {
+        "word": "Stammkunde",
+        "translation": "regular customer",
+        "pronunciation": "shtam-kun-de",
+        "hint": "Als ___ erhalten Sie besondere Vorteile."
+    },
+    {
+        "word": "Garantie",
+        "translation": "warranty, guarantee",
+        "pronunciation": "ga-ran-tee",
+        "hint": "Das Gerät hat zwei Jahre ___."
+    },
+    {
+        "word": "Verfügbarkeit",
+        "translation": "availability",
+        "pronunciation": "fer-füg-bar-kite",
+        "hint": "Ich prüfe die ___ des Artikels."
+    },
+    {
+        "word": "Selbstbedienung",
+        "translation": "self-service",
+        "pronunciation": "zelpst-be-dee-nung",
+        "hint": "In diesem Bereich ist ___."
+    },
+    {
+        "word": "Anprobe",
+        "translation": "fitting, trying on",
+        "pronunciation": "an-pro-be",
+        "hint": "Die ___ ist gleich hier drüben."
+    },
+    {
+        "word": "Ware",
+        "translation": "goods, merchandise",
+        "pronunciation": "va-re",
+        "hint": "Die neue ___ ist gerade angekommen."
     }
 ]
 

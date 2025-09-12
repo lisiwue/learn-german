@@ -963,5 +963,222 @@
         "answer": "Freundschaft, Respekt und Offenheit."
       }
     ]
+  },
+  {
+    "title": "Ein Tag im Leben eines Sozialarbeiters",
+    "german_text": "Jonas ist Sozialarbeiter in einer deutschen Großstadt. Sein Arbeitstag beginnt früh im Büro einer Hilfsorganisation. Heute hat er viele Termine. Zuerst trifft er eine Familie aus Syrien. Sie sind erst vor wenigen Wochen nach Deutschland gekommen und brauchen Hilfe bei den amtlichen Formularen. Jonas erklärt geduldig, welche Anträge sie ausfüllen müssen, um eine Wohnung und finanzielle Unterstützung zu bekommen. Die Kommunikation ist nicht immer einfach, oft hilft ein Übersetzer per Telefon.\n\nDanach fährt Jonas zu einer Gemeinschaftsunterkunft. Dort wohnen viele Geflüchtete aus verschiedenen Ländern. Er spricht mit einem jungen Mann aus Afghanistan, der eine Ausbildung als Mechaniker beginnen möchte. Jonas hat bereits eine Werkstatt gefunden, die bereit ist, ihn einzustellen. Er überbringt die gute Nachricht und sieht die Freude in den Augen des Mannes. Solche Momente geben Jonas Kraft für seine Arbeit.\n\nAm Nachmittag organisiert er einen Sprachkurs für eine Gruppe von Frauen. Viele von ihnen haben in ihrer Heimat nie die Schule besucht. Der Kurs ist eine Chance, nicht nur Deutsch zu lernen, sondern auch Kontakte zu knüpfen. Es gibt Kaffee und Kuchen, und die Atmosphäre ist entspannt.\n\nSpäter muss Jonas einen Konflikt in der Unterkunft lösen. Zwei Familien streiten sich wegen der Küchennutzung. Jonas hört sich beide Seiten an und schlägt einen Kompromiss vor. Er weiß, dass das Zusammenleben auf engem Raum schwierig sein kann.\n\nSein letzter Termin ist ein Treffen mit ehrenamtlichen Helfern. Sie planen ein Fest für die Kinder in der Unterkunft. Es soll Spiele, Musik und internationales Essen geben. Jonas ist dankbar für die Unterstützung der Freiwilligen.\n\nAls Jonas am Abend nach Hause geht, ist er müde, aber auch zufrieden. Er weiß, dass seine Arbeit einen Unterschied macht. Jeder kleine Erfolg, jedes Lächeln, ist eine Bestätigung für ihn. Es ist ein anspruchsvoller, aber sehr erfüllender Beruf.",
+    "translations": {
+      "sozialarbeiter": { "en": "social worker", "pronunciation": "zo-tsyal-ar-by-ter" },
+      "hilfsorganisation": { "en": "aid organization", "pronunciation": "hilfs-or-ga-ni-za-tsyon" },
+      "amtlichen": { "en": "official", "pronunciation": "amt-li-khen" },
+      "formularen": { "en": "forms", "pronunciation": "for-moo-la-ren" },
+      "anträge": { "en": "applications", "pronunciation": "an-tray-ge" },
+      "finanzielle": { "en": "financial", "pronunciation": "fi-nan-tsy-el-le" },
+      "unterstützung": { "en": "support", "pronunciation": "un-ter-shtu-tsung" },
+      "übersetzer": { "en": "translator", "pronunciation": "ue-ber-ze-tser" },
+      "gemeinschaftsunterkunft": { "en": "shared accommodation", "pronunciation": "ge-mine-shafts-un-ter-kunft" },
+      "geflüchtete": { "en": "refugees", "pronunciation": "ge-fluesh-te-te" },
+      "ausbildung": { "en": "apprenticeship", "pronunciation": "ows-bil-dung" },
+      "werkstatt": { "en": "workshop", "pronunciation": "verk-shtat" },
+      "einzustellen": { "en": "to hire", "pronunciation": "ine-tsu-shtel-len" },
+      "überbringt": { "en": "delivers", "pronunciation": "ue-ber-bringt" },
+      "kraft": { "en": "strength", "pronunciation": "kraft" },
+      "sprachkurs": { "en": "language course", "pronunciation": "shprakh-kurs" },
+      "kontakte": { "en": "contacts", "pronunciation": "kon-tak-te" },
+      "knüpfen": { "en": "to establish", "pronunciation": "knuep-fen" },
+      "konflikt": { "en": "conflict", "pronunciation": "kon-flikt" },
+      "küchennutzung": { "en": "kitchen use", "pronunciation": "kue-khen-nu-tsung" },
+      "kompromiss": { "en": "compromise", "pronunciation": "kom-pro-miss" },
+      "zusammenleben": { "en": "living together", "pronunciation": "tsu-zam-men-le-ben" },
+      "engem": { "en": "narrow, tight", "pronunciation": "eng-em" },
+      "ehrenamtlichen": { "en": "voluntary", "pronunciation": "e-ren-amt-li-khen" },
+      "freiwilligen": { "en": "volunteers", "pronunciation": "fry-vil-li-gen" },
+      "unterschied": { "en": "difference", "pronunciation": "un-ter-sheet" },
+      "bestätigung": { "en": "confirmation", "pronunciation": "be-shtay-ti-gung" },
+      "erfüllender": { "en": "fulfilling", "pronunciation": "er-fuel-len-der" }
+    },
+    "questions": [
+      {
+        "question": "Wobei hilft Jonas der syrischen Familie?",
+        "options": [
+          "Beim Ausfüllen von amtlichen Formularen.",
+          "Beim Kochen.",
+          "Beim Deutschlernen."
+        ],
+        "answer": "Beim Ausfüllen von amtlichen Formularen."
+      },
+      {
+        "question": "Welche gute Nachricht überbringt Jonas dem jungen Mann aus Afghanistan?",
+        "options": [
+          "Dass er eine Ausbildungsstelle als Mechaniker hat.",
+          "Dass er eine neue Wohnung hat.",
+          "Dass seine Familie nach Deutschland kommt."
+        ],
+        "answer": "Dass er eine Ausbildungsstelle als Mechaniker hat."
+      },
+      {
+        "question": "Was organisiert Jonas am Nachmittag?",
+        "options": [
+          "Einen Sprachkurs für Frauen.",
+          "Ein Fest für Kinder.",
+          "Ein Treffen mit ehrenamtlichen Helfern."
+        ],
+        "answer": "Einen Sprachkurs für Frauen."
+      },
+      {
+        "question": "Warum ist Jonas am Abend zufrieden?",
+        "options": [
+          "Weil er weiß, dass seine Arbeit einen Unterschied macht.",
+          "Weil er viel Geld verdient hat.",
+          "Weil er früh Feierabend hatte."
+        ],
+        "answer": "Weil er weiß, dass seine Arbeit einen Unterschied macht."
+      }
+    ]
+  },
+  {
+    "title": "Hilfe für die Jüngsten: Eine Sozialarbeiterin im Einsatz",
+    "german_text": "Lena arbeitet als Sozialarbeiterin beim Jugendamt in einer mittelgroßen Stadt. Ihre Aufgabe ist es, Kindern und Jugendlichen in schwierigen Situationen zu helfen. Kein Tag ist wie der andere, und oft muss sie flexibel sein. Heute Morgen besucht sie eine Familie, in der es oft Streit gibt. Die Eltern sind überfordert und der 14-jährige Sohn, Tim, hat Probleme in der Schule. Lena spricht mit allen Beteiligten. Sie hört zu, stellt Fragen und versucht, gemeinsam eine Lösung zu finden. Sie schlägt eine Familientherapie vor und gibt den Eltern Adressen von Beratungsstellen.\n\nZurück im Büro dokumentiert sie das Gespräch. Sorgfältige Aktenführung ist wichtig, um den Überblick zu behalten. Danach telefoniert sie mit einer Lehrerin. Es geht um ein 10-jähriges Mädchen, das im Unterricht oft unkonzentriert ist und traurig wirkt. Lena vereinbart einen Termin, um das Mädchen und ihre Familie zu Hause zu besuchen und die Ursachen zu ergründen.\n\nAm Nachmittag leitet Lena eine Gruppensitzung für Teenager. Das Thema heute ist Mobbing. Die Jugendlichen erzählen von ihren Erfahrungen, geben sich gegenseitig Ratschläge und stärken ihr Selbstbewusstsein. Lena moderiert die Diskussion und achtet darauf, dass jeder zu Wort kommt. Sie ist beeindruckt, wie offen und ehrlich die jungen Leute sind.\n\nSpäter am Tag hat sie einen Notfall. Ein 16-jähriges Mädchen ist von zu Hause weggelaufen. Lena arbeitet eng mit der Polizei zusammen, um sie zu finden. Nach einigen Stunden wird das Mädchen gefunden. Lena holt sie ab und bringt sie vorübergehend in einer Jugendschutzeinrichtung unter. Dort ist sie sicher und kann zur Ruhe kommen.\n\nAm Ende des Tages ist Lena erschöpft. Die Arbeit ist emotional sehr fordernd. Aber wenn sie sieht, dass ein Kind wieder lacht oder ein Jugendlicher einen neuen Weg einschlägt, weiß sie, warum sie diesen Beruf gewählt hat. Es ist die Hoffnung auf eine bessere Zukunft für die Jüngsten, die sie antreibt.",
+    "translations": {
+      "jugendamt": { "en": "youth welfare office", "pronunciation": "yu-gend-amt" },
+      "jugendlichen": { "en": "adolescents", "pronunciation": "yu-gend-li-khen" },
+      "situationen": { "en": "situations", "pronunciation": "zi-tu-a-tsyo-nen" },
+      "überfordert": { "en": "overwhelmed", "pronunciation": "ue-ber-for-dert" },
+      "beteiligten": { "en": "involved parties", "pronunciation": "be-ty-lig-ten" },
+      "familientherapie": { "en": "family therapy", "pronunciation": "fa-mi-li-en-te-ra-pee" },
+      "beratungsstellen": { "en": "counseling centers", "pronunciation": "be-ra-tungs-shtel-len" },
+      "dokumentiert": { "en": "documents", "pronunciation": "do-ku-men-teert" },
+      "aktenführung": { "en": "record keeping", "pronunciation": "ak-ten-fue-rung" },
+      "überblick": { "en": "overview", "pronunciation": "ue-ber-blik" },
+      "unkonzentriert": { "en": "unfocused", "pronunciation": "un-kon-tsen-treert" },
+      "ursachen": { "en": "causes", "pronunciation": "ur-za-khen" },
+      "ergründen": { "en": "to explore", "pronunciation": "er-gruen-den" },
+      "gruppensitzung": { "en": "group session", "pronunciation": "grup-pen-zi-tsung" },
+      "mobbing": { "en": "bullying", "pronunciation": "mob-bing" },
+      "ratschläge": { "en": "advice", "pronunciation": "rat-shlay-ge" },
+      "selbstbewusstsein": { "en": "self-confidence", "pronunciation": "zelpst-be-vust-zine" },
+      "moderiert": { "en": "moderates", "pronunciation": "mo-de-reert" },
+      "notfall": { "en": "emergency", "pronunciation": "noht-fal" },
+      "weggelaufen": { "en": "run away", "pronunciation": "vek-ge-lau-fen" },
+      "vorübergehend": { "en": "temporarily", "pronunciation": "fo-rue-ber-gay-end" },
+      "jugendschutzeinrichtung": { "en": "youth protection facility", "pronunciation": "yu-gend-shuts-ine-rich-tung" },
+      "unterbringen": { "en": "to accommodate", "pronunciation": "un-ter-bring-en" },
+      "emotional": { "en": "emotional", "pronunciation": "e-mo-tsyo-nal" },
+      "fordernd": { "en": "demanding", "pronunciation": "for-dernd" },
+      "einschlägt": { "en": "embarks on", "pronunciation": "ine-shlaygt" },
+      "antreibt": { "en": "drives, motivates", "pronunciation": "an-trybt" }
+    },
+    "questions": [
+      {
+        "question": "Warum besucht Lena die Familie am Morgen?",
+        "options": [
+          "Weil es oft Streit gibt und der Sohn Probleme in der Schule hat.",
+          "Weil sie Kaffee trinken möchte.",
+          "Weil sie die Wohnung besichtigen will."
+        ],
+        "answer": "Weil es oft Streit gibt und der Sohn Probleme in der Schule hat."
+      },
+      {
+        "question": "Was ist das Thema der Gruppensitzung am Nachmittag?",
+        "options": [
+          "Mobbing.",
+          "Schulnoten.",
+          "Zukunftspläne."
+        ],
+        "answer": "Mobbing."
+      },
+      {
+        "question": "Was passiert bei dem Notfall am späten Nachmittag?",
+        "options": [
+          "Ein 16-jähriges Mädchen ist von zu Hause weggelaufen.",
+          "Ein Feuer ist ausgebrochen.",
+          "Ein Kind hat sich verletzt."
+        ],
+        "answer": "Ein 16-jähriges Mädchen ist von zu Hause weggelaufen."
+      },
+      {
+        "question": "Was motiviert Lena in ihrem anspruchsvollen Beruf?",
+        "options": [
+          "Die Hoffnung auf eine bessere Zukunft für die Kinder und Jugendlichen.",
+          "Das hohe Gehalt.",
+          "Die flexiblen Arbeitszeiten."
+        ],
+        "answer": "Die Hoffnung auf eine bessere Zukunft für die Kinder und Jugendlichen."
+      }
+    ]
+  },
+  {
+    "title": "Aktiv in Würzburg: Eine Tour mit Rad und Laufschuhen",
+    "german_text": "An einem sonnigen Samstagmorgen beschließt Leo, die Stadt Würzburg sportlich zu erkunden. Er schnappt sich sein Fahrrad und startet seine Tour am Ufer des Mains. Die Luft ist frisch und der Radweg ist von grünen Wiesen und alten Bäumen gesäumt. Er fährt flussaufwärts, vorbei an der Alten Mainbrücke mit ihren beeindruckenden Heiligenfiguren. Viele Jogger und Spaziergänger sind ebenfalls unterwegs und genießen das schöne Wetter.\n\nSein erstes Ziel ist die Festung Marienberg, die hoch über der Stadt thront. Er stellt sein Fahrrad am Fuße des Hügels ab und wechselt zu seinen Laufschuhen. Der Anstieg ist steil und anspruchsvoll, aber die Anstrengung lohnt sich. Oben angekommen, wird er mit einer atemberaubenden Aussicht belohnt. Er blickt über die roten Dächer der Altstadt, den glitzernden Main und die umliegenden Weinberge. Er nimmt sich einen Moment Zeit, um durchzuatmen und die Szenerie zu genießen.\n\nNach einer kurzen Pause läuft er wieder hinab und schwingt sich zurück auf sein Rad. Er überquert den Fluss und fährt in Richtung des Residenzgartens. Dieser prachtvolle Park hinter der Würzburger Residenz ist ein idealer Ort für eine entspannte Laufrunde. Er joggt entlang der symmetrisch angelegten Wege, vorbei an kunstvollen Skulpturen und bunten Blumenbeeten. Die Ruhe hier ist ein wunderbarer Kontrast zur belebten Innenstadt.\n\nZum Abschluss seiner Tour gönnt er sich eine Belohnung. Er kauft sich ein großes Eis in einer der vielen Eisdielen in der Innenstadt und setzt sich an den Mainkai. Während er sein Eis isst, beobachtet er die Schiffe, die langsam auf dem Fluss vorbeiziehen. Er fühlt sich erfrischt und voller Energie. Für Leo gibt es kaum etwas Schöneres, als seine Heimatstadt aktiv zu erleben und dabei immer wieder neue Ecken zu entdecken.",
+    "translations": {
+      "sportlich": { "en": "sporty", "pronunciation": "shport-likh" },
+      "erkunden": { "en": "to explore", "pronunciation": "er-kun-den" },
+      "ufer": { "en": "shore, bank", "pronunciation": "oo-fer" },
+      "radweg": { "en": "bike path", "pronunciation": "rat-veg" },
+      "gesäumt": { "en": "lined", "pronunciation": "ge-soymt" },
+      "flussaufwärts": { "en": "upstream", "pronunciation": "flus-auf-verts" },
+      "heiligenfiguren": { "en": "statues of saints", "pronunciation": "hy-li-gen-fi-gu-ren" },
+      "spaziergänger": { "en": "walkers", "pronunciation": "shpa-tseer-geng-er" },
+      "thront": { "en": "is enthroned", "pronunciation": "trohnt" },
+      "fuße": { "en": "foot, base", "pronunciation": "foo-sse" },
+      "anstrengung": { "en": "effort", "pronunciation": "an-shtreng-ung" },
+      "lohnt sich": { "en": "is worth it", "pronunciation": "lohnt zikh" },
+      "atemberaubenden": { "en": "breathtaking", "pronunciation": "a-tem-be-rau-benden" },
+      "umliegenden": { "en": "surrounding", "pronunciation": "um-lee-gen-den" },
+      "durchzuatmen": { "en": "to take a deep breath", "pronunciation": "durkh-tsu-at-men" },
+      "szenerie": { "en": "scenery", "pronunciation": "stse-ne-ree" },
+      "schwingt sich": { "en": "swings himself", "pronunciation": "shvingt zikh" },
+      "residenzgarten": { "en": "Residence Garden", "pronunciation": "re-zi-dents-gar-ten" },
+      "prachtvolle": { "en": "magnificent", "pronunciation": "prakht-fol-le" },
+      "laufrunde": { "en": "running lap", "pronunciation": "lauf-run-de" },
+      "symmetrisch": { "en": "symmetrical", "pronunciation": "zy-me-trish" },
+      "angelegten": { "en": "laid out", "pronunciation": "an-ge-leg-ten" },
+      "skulpturen": { "en": "sculptures", "pronunciation": "skulp-tu-ren" },
+      "blumenbeeten": { "en": "flower beds", "pronunciation": "bloo-men-bay-ten" },
+      "kontrast": { "en": "contrast", "pronunciation": "kon-trast" },
+      "gönnt sich": { "en": "treats himself", "pronunciation": "goent zikh" },
+      "eisdielen": { "en": "ice cream parlors", "pronunciation": "ice-dee-len" },
+      "mainkai": { "en": "Main quay", "pronunciation": "mine-ky" },
+      "erfrischt": { "en": "refreshed", "pronunciation": "er-frisht" },
+      "heimatstadt": { "en": "hometown", "pronunciation": "hy-mat-shtat" }
+    },
+    "questions": [
+      {
+        "question": "Wo startet Leo seine Fahrradtour?",
+        "options": [
+          "Am Ufer des Mains.",
+          "Auf der Festung Marienberg.",
+          "Im Residenzgarten."
+        ],
+        "answer": "Am Ufer des Mains."
+      },
+      {
+        "question": "Was belohnt Leo für den anstrengenden Anstieg zur Festung Marienberg?",
+        "options": [
+          "Eine atemberaubende Aussicht über Würzburg.",
+          "Ein kostenloses Eis.",
+          "Ein Treffen mit Freunden."
+        ],
+        "answer": "Eine atemberaubende Aussicht über Würzburg."
+      },
+      {
+        "question": "Wo macht Leo eine entspannte Laufrunde?",
+        "options": [
+          "Im Residenzgarten.",
+          "Auf der Alten Mainbrücke.",
+          "Entlang der Autobahn."
+        ],
+        "answer": "Im Residenzgarten."
+      },
+      {
+        "question": "Was macht Leo zum Abschluss seiner sportlichen Tour?",
+        "options": [
+          "Er isst ein Eis am Mainkai.",
+          "Er fährt direkt nach Hause.",
+          "Er geht schwimmen."
+        ],
+        "answer": "Er isst ein Eis am Mainkai."
+      }
+    ]
   }
 ]
