@@ -137,25 +137,61 @@ function createStoryCard(story, storyIndex) {
 
 
 
+let allFlashcards = [];
+
 async function loadFlashcards() {
     try {
         const response = await fetch('data/flashcards.json');
         if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
-        const flashcards = await response.json();
-        const flashcardsSection = document.getElementById('flashcards');
-        flashcardsSection.innerHTML = '';
-        flashcards.forEach(flashcard => {
-            flashcardsSection.appendChild(createFlashcard(flashcard));
+        allFlashcards = await response.json();
+        
+        const allFlashcardsContainer = document.getElementById('all-flashcards-container');
+        allFlashcardsContainer.innerHTML = '';
+        allFlashcards.forEach(flashcard => {
+            allFlashcardsContainer.appendChild(createFlashcard(flashcard));
         });
+
+        document.getElementById('randomize-flashcards').addEventListener('click', displayRandomFlashcards);
+        document.getElementById('flashcard-count').max = allFlashcards.length;
+
     } catch (error) {
         console.error('Error loading flashcards:', error);
         document.getElementById('flashcards').innerHTML = '<p>Error loading flashcards.</p>';
     }
 }
 
-function createFlashcard(flashcardData) {
+function displayRandomFlashcards() {
+    const countInput = document.getElementById('flashcard-count');
+    const count = parseInt(countInput.value, 10);
+    const separator = document.getElementById('flashcard-separator');
+
+    if (isNaN(count) || count <= 0 || count > allFlashcards.length) {
+        alert(`Please enter a number between 1 and ${allFlashcards.length}.`);
+        separator.style.display = 'none';
+        return;
+    }
+
+    const randomFlashcards = shuffle([...allFlashcards]).slice(0, count);
+    
+    const randomContainer = document.getElementById('random-flashcards-container');
+    randomContainer.innerHTML = '';
+    randomFlashcards.forEach(flashcard => {
+        randomContainer.appendChild(createFlashcard(flashcard, true));
+    });
+
+    if (count > 0) {
+        separator.style.display = 'block';
+    } else {
+        separator.style.display = 'none';
+    }
+}
+
+function createFlashcard(flashcardData, isRandom) {
     const container = document.createElement('div');
     container.className = 'flashcard-container';
+    if (isRandom) {
+        container.classList.add('random-flashcard');
+    }
 
     const card = document.createElement('div');
     card.className = 'flashcard';

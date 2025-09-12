@@ -24,7 +24,13 @@
 
 
         <section id="flashcards" class="content-section">
-            <!-- Flashcards will be loaded here -->
+            <div id="flashcard-controls">
+                <input type="number" id="flashcard-count" min="1" placeholder="Number of cards">
+                <button id="randomize-flashcards">Choose Random Flashcards</button>
+            </div>
+            <div id="random-flashcards-container"></div>
+            <hr id="flashcard-separator" style="display: none;">
+            <div id="all-flashcards-container"></div>
         </section>
     </main>
 
